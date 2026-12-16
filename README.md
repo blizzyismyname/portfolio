@@ -6,12 +6,6 @@ A map of my work in one place: architecture experiments, game-jam entries and ga
 
 ## My Experiments
 
-### [Netcode Architecture Experiment](https://github.com/blizzyismyname/netcode-architecture-experiment)
-
-`Unity 6` `C#` `Netcode for GameObjects` `VContainer` — **Status: Experiment**
-
-An architecture experiment and multiplayer prototype: a VContainer composition root with project- and scene-level scopes, an event bus between networking, UI and scene flow, transport-agnostic network services (Singleplayer, Unity Transport, Facepunch/Steam), UI Toolkit menus wired through DI, and an FSM-driven player controller.
-
 ### [Domain-Oriented Framework (DOF)](https://github.com/blizzyismyname/domain-oriented-framework)
 
 `Unity` `C#` `Roslyn` `Source Generators` — **Status: Experiment — design specification**
