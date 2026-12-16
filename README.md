@@ -6,6 +6,12 @@ A map of my work in one place: architecture experiments, game-jam entries and ga
 
 ## My Experiments
 
+### [Netcode Architecture Experiment](https://github.com/blizzyismyname/netcode-architecture-experiment)
+
+`Unity 6` `C#` `Netcode for GameObjects` `VContainer` — **Status: Experiment**
+
+An architecture experiment and multiplayer prototype: a VContainer composition root with project- and scene-level scopes, an event bus between networking, UI and scene flow, transport-agnostic network services (Singleplayer, Unity Transport, Facepunch/Steam), UI Toolkit menus wired through DI, and an FSM-driven player controller.
+
 ### [Domain-Oriented Framework (DOF)](https://github.com/blizzyismyname/domain-oriented-framework)
 
 `Unity` `C#` `Roslyn` `Source Generators` — **Status: Experiment — design specification**
@@ -26,10 +32,4 @@ A 2D wave-based arena shooter built for the 08/05/26 mini game jam. Survive esca
 
 ## My Games
 
-### [Strange Crystal Farm — Prototype v1](https://github.com/blizzyismyname/strange-crystal-farm-prototype)
-
-`Unity 6` `C#` `Prototype` — **Status: Prototype v1 · AI-written**
-
-A playable prototype of a crystal mining and farming game with a complete gameplay loop: start with 50 credits, mine crystal nodes, process crystals in CCU stations, sell them at the market and buy masks that unlock deeper zones on the way to Gold crystals. Covered by EditMode and PlayMode tests. Version 2 is in progress.
-
-[README](https://github.com/blizzyismyname/strange-crystal-farm-prototype) (main branch) · [source code](https://github.com/blizzyismyname/strange-crystal-farm-prototype/tree/v1) (v1 branch)
+New games are in progress.
